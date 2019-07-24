@@ -11,3 +11,7 @@
 
 ![](https://pbs.twimg.com/media/D04nH9tX4AI3R59.jpg:large)
 
+## Videos
+
+- [The definitive guide to the Bumps](https://www.youtube.com/watch?v=JdnJH7fc6us&feature=youtu.be&fbclid=IwAR30Ass_cwvfnB9sLdWpxzwZ9QZiqdgkP08rGA1PgpsHSifURGYLdn45EFI)
+
