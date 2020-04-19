@@ -15,3 +15,9 @@
 
 - [The definitive guide to the Bumps](https://www.youtube.com/watch?v=JdnJH7fc6us&feature=youtu.be&fbclid=IwAR30Ass_cwvfnB9sLdWpxzwZ9QZiqdgkP08rGA1PgpsHSifURGYLdn45EFI)
 
+## Others
+
+- [Eton - Highlights of the Bumping Races (2019)](https://www.etoncollege.com/newsarticle/highlights-of-the-bumping-races)
+- [Oxford City Bumping Races (2000-2004)](http://users.ox.ac.uk/~azzopard/ocbr/bumps_records.html)
+- [Oxford City Bumping Races (2016-2019)](http://oxfordrowingclub.org.uk/oxford-city-bumping-races/)
+
