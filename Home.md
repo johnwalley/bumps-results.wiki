@@ -21,6 +21,10 @@
 - [Oxford City Bumping Races (2000-2004)](http://users.ox.ac.uk/~azzopard/ocbr/bumps_records.html)
 - [Oxford City Bumping Races (2016-2019)](http://oxfordrowingclub.org.uk/oxford-city-bumping-races/)
 
+## Results
+
+- [First and third Trinity Boat Club](https://www.firstandthird.org/results/show.phtml)
+
 ## Analysis
 
 - https://www.r-bloggers.com/2019/11/predicting-the-unpredictable-analysing-rowing-in-cambridge-pt-1/
