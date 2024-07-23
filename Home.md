@@ -1,5 +1,9 @@
 # Resources
 
+## Links
+
+- [A History of Oxford College Rowing](https://eodg.atm.ox.ac.uk/user/dudhia/rowing/history.html)
+
 ## Books
 
 - [Oxford rowing; a history of boat-racing at Oxford from the earliest times, with a record of the races; compiled principally from official sources](https://archive.org/stream/oxfordrowinghist00sheruoft)
