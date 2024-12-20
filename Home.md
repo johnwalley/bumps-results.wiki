@@ -30,6 +30,7 @@
 ## Results
 
 - [First and third Trinity Boat Club](https://www.firstandthird.org/results/show.phtml)
+- [Shrewsbury School](https://bumps.rssbc.org.uk/)
 
 ## Analysis
 
