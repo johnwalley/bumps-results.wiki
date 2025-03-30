@@ -36,3 +36,7 @@
 
 - https://www.r-bloggers.com/2019/11/predicting-the-unpredictable-analysing-rowing-in-cambridge-pt-1/
 
+## History
+
+- [Champs Club History](https://www.championrowing.uk/club-history)
+
