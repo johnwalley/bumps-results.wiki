@@ -6,6 +6,7 @@
 - [A History of the County of Cambridge and the Isle of Ely: Volume 5](https://www.british-history.ac.uk/vch/cambs/vol5/pp279-303#h3-s3)
 - [Cambridge Scouts Boat Club: History](https://cambridgedistrictscoutarchive.com/cambridge-scouts-boat-club-history/)
 - [The Oriel Crew Book](https://theorielcrewbook.com/bumps)
+- [200 years of Bumps Racing](https://crossedblades.com/articles/200-years-of-bumps-racing-by-howard-aiken/)
 
 ## Books
 
